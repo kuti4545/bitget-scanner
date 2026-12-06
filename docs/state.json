@@ -46,25 +46,10 @@
     "BZUSDT:SHORT": "2026-09-30T15:19:09.092729+00:00",
     "CLUSDT:SHORT": "2026-10-01T09:11:48.389340+00:00",
     "STRKUSDT:LONG": "2026-10-05T14:24:23.871551+00:00",
-    "OPENAIUSDT:SHORT": "2026-11-23T09:44:13.369216+00:00"
+    "OPENAIUSDT:SHORT": "2026-11-23T09:44:13.369216+00:00",
+    "ETHUSDT:SHORT": "2026-12-06T04:01:52.408906+00:00"
   },
   "journal": [
-    {
-      "symbol": "CLUSDT",
-      "direction": "LONG",
-      "score": 8.2,
-      "setup": "DIP",
-      "regime": "TREND",
-      "h4": "YUKARI",
-      "price": 90.016,
-      "sl": 89.4685,
-      "tp1": 90.8372,
-      "ts": "2026-09-03T06:46:11.803697+00:00",
-      "p2h": 91.552,
-      "p8h": 91.999,
-      "r2h": 1.71,
-      "r8h": 2.2
-    },
     {
       "symbol": "BTWUSDT",
       "direction": "LONG",
@@ -688,6 +673,22 @@
       "p8h": 1282.49,
       "r2h": -3.56,
       "r8h": -3.56
+    },
+    {
+      "symbol": "ETHUSDT",
+      "direction": "SHORT",
+      "score": 8.6,
+      "setup": "TEPE",
+      "regime": "TREND",
+      "h4": "AŞAĞI",
+      "price": 1390.84,
+      "sl": 1409.77,
+      "tp1": 1362.45,
+      "ts": "2026-12-06T04:01:52.408928+00:00",
+      "p2h": null,
+      "p8h": null,
+      "r2h": null,
+      "r8h": null
     }
   ],
   "pending": []
